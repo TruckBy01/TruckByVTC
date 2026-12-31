@@ -17,7 +17,7 @@ Nuestra organización reúne diferentes áreas de actividad, departamentos, prof
 
 A través de nuestra plataforma digital ofrecemos un espacio donde visitantes, colaboradores, conductores y miembros de la organización pueden conocer nuestra actividad y acceder a los servicios correspondientes.
 
-Nuestra actividad de transporte se desarrolla principalmente en el entorno de simulación de Euro Truck Simulator 2 y American Truck Simulator.
+Nuestra actividad de transporte se desarrolla principalmente en el entorno de simulación de Euro Truck Simulator 2 y American Truck Simulator de España.
 
 ## 🎯 Nuestra misión
 

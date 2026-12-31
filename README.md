@@ -1,169 +1,234 @@
-# TruckByVTC
+# 🚛 TRUCKBY GROUP
+
+### Transporte, logística y soluciones empresariales.
 
 
 
-**# 🚛 TruckBy Logistics**
+\
 
-### Conectando destinos, construyendo confianza.
-
-![TruckBy Logistics](https://img.shields.io/badge/TruckBy-Logistics-orange)
-![Project](https://img.shields.io/badge/Project-VTC-blue)
-![Platform](https://img.shields.io/badge/Platform-ETS2-informational)
-![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
 
 ---
 
-## 🏢 Sobre el proyecto
+## 🏢 Sobre nosotros
 
-**TruckBy Logistics** es una empresa de transporte virtual perteneciente a TruckBy Group, creada para desarrollar una experiencia logística organizada, realista y profesional dentro de Euro Truck Simulator 2.
+**TruckBY Group** es una organización empresarial de transporte y logística virtual, creada para desarrollar una estructura corporativa inspirada en el funcionamiento de una compañía profesional del sector del transporte por carretera.
 
-El proyecto busca combinar conducción, gestión empresarial, administración de flota, coordinación de conductores y operaciones logísticas.
+Nuestra organización reúne diferentes áreas de actividad, departamentos, profesionales y herramientas digitales destinadas a gestionar operaciones, flota, personal, comunicación y servicios logísticos.
 
-Nuestra sede inicial se encuentra en Madrid, España.
+A través de nuestra plataforma digital ofrecemos un espacio donde visitantes, colaboradores, conductores y miembros de la organización pueden conocer nuestra actividad y acceder a los servicios correspondientes.
+
+Nuestra actividad de transporte se desarrolla principalmente en el entorno de simulación de Euro Truck Simulator 2 y American Truck Simulator.
 
 ## 🎯 Nuestra misión
 
-Construir una empresa virtual de transporte con una estructura profesional, una comunidad comprometida y un sistema de gestión inspirado en el funcionamiento de una empresa logística real.
+Ofrecer una experiencia de transporte virtual organizada, profesional y orientada a la calidad del servicio, mediante una estructura empresarial que fomente la responsabilidad, la coordinación y el trabajo en equipo.
 
 ## 🌍 Nuestra visión
 
-Convertir TruckBy Logistics en una organización de transporte virtual con presencia internacional, una flota organizada y herramientas propias de gestión.
+Construir una organización de transporte virtual con presencia internacional, una flota estructurada, departamentos especializados y un ecosistema tecnológico propio.
 
 ## 💎 Nuestros valores
 
-- Profesionalidad.
-- Responsabilidad.
-- Confianza.
-- Organización.
+- Profesionalidad y responsabilidad.
+- Compromiso con nuestros colaboradores.
+- Calidad y organización operativa.
+- Transparencia y confianza.
+- Innovación tecnológica.
+- Seguridad y protección de datos.
 - Trabajo en equipo.
-- Compromiso con la comunidad.
 
 ---
 
-## 🏗️ Estructura del proyecto
+## 🏗️ Estructura corporativa
 
-El ecosistema TruckBy está dividido en diferentes áreas:
+TruckBY Group contará con diferentes divisiones y departamentos especializados.
 
-| Área | Descripción |
-|---|---|
-| TruckBy Logistics | Empresa matriz de transporte virtual |
-| TruckBy VTC | División operativa de ETS2 |
-| TruckBy Control Center | Futuro centro de administración y gestión |
-| TruckBy Group | Estructura corporativa |
+| División              | Actividad                                 |
+| --------------------- | ----------------------------------------- |
+| Dirección General     | Estrategia y supervisión corporativa      |
+| TruckBY Logistics     | Transporte y operaciones logísticas       |
+| TruckBY VTC           | Actividad operativa en ETS2 y ATS         |
+| Recursos Humanos      | Gestión de empleados y conductores        |
+| Administración        | Gestión documental y económica            |
+| Tráfico y Operaciones | Planificación y coordinación de servicios |
+| Gestión de Flota      | Vehículos, remolques y mantenimiento      |
+| Comunicación          | Información y relaciones con la comunidad |
+| Tecnología            | Desarrollo y mantenimiento de plataformas |
 
-## 🚛 Operaciones
+## 🚛 Servicios y actividades
 
-Las principales áreas de actividad serán:
+Las actividades previstas de TruckBY incluyen:
 
-- Transporte nacional e internacional.
-- Planificación de rutas.
-- Gestión de conductores.
-- Administración de flota.
-- Control de entregas.
-- Seguimiento de kilómetros.
+- Transporte nacional e internacional virtual.
+- Distribución de mercancías.
+- Transporte de larga distancia.
+- Planificación y optimización de rutas.
+- Gestión de operaciones.
 - Organización de convoyes.
-- Informes operativos.
+- Coordinación de conductores.
+- Administración de flota.
+- Seguimiento de entregas.
+- Informes de actividad.
 
-## 🏢 Instalaciones
+## 🏢 Instalaciones y centros operativos
 
-**Sede principal:** Madrid, España.
+La organización dispondrá de una estructura de instalaciones virtuales para representar su actividad logística.
 
-- Garaje adquirido en Euro Truck Simulator 2.
-- Capacidad inicial: 5 camiones.
-- Estado: En configuración.
+- Sede central.
+- Centros operativos.
+- Garajes y bases de vehículos.
+- Zonas de estacionamiento.
+- Áreas de mantenimiento.
+- Centros de coordinación.
 
-## 👥 Departamentos
+**Sede inicial:** Madrid, España.
 
-La estructura organizativa prevista incluye:
+Las instalaciones y capacidades se actualizarán conforme avance el proyecto.
 
-1. Dirección General.
-2. Administración.
-3. Tráfico y Operaciones.
-4. Gestión de Flota.
-5. Recursos Humanos.
-6. Conductores.
-7. Soporte Técnico.
+## 👥 Recursos Humanos
 
-## 🖥️ Tecnologías y herramientas
+TruckBY contará con un departamento dedicado a la gestión de las personas que forman parte de la organización.
 
-| Tecnología | Utilización |
-|---|---|
-| HTML5 | Estructura de la web |
-| CSS3 | Diseño corporativo |
-| JavaScript | Interactividad |
-| Trucky | Registro de actividad y estadísticas |
-| Discord | Comunicación y comunidad |
-| Euro Truck Simulator 2 | Simulación de transporte |
+Sus funciones incluirán:
 
-*Las integraciones y conexiones externas se habilitarán progresivamente.*
+- Incorporación de nuevos conductores.
+- Gestión de solicitudes.
+- Expedientes de empleados.
+- Gestión de perfiles y categorías.
+- Control de actividad.
+- Formación interna.
+- Comunicación con los trabajadores.
+- Gestión de vacaciones y permisos.
+- Reconocimientos y evaluaciones.
 
-## 📊 TruckBy Control Center
+## 🤝 Trabaja con nosotros
 
-El futuro panel privado de TruckBy tendrá como objetivo centralizar:
+La página web dispondrá de un portal público de incorporación.
 
-- Gestión económica.
-- Inventario de camiones.
-- Registro de conductores.
-- Departamentos y permisos.
-- Viajes y entregas.
-- Estadísticas.
-- Historial de operaciones.
-- Auditoría de movimientos.
+Los interesados podrán:
+
+- Conocer las oportunidades de incorporación.
+- Consultar los requisitos.
+- Presentar solicitudes.
+- Registrarse como candidatos.
+- Consultar el estado de su solicitud.
+- Contactar con Recursos Humanos.
+
+Todas las incorporaciones estarán sujetas a revisión y aprobación.
+
+## 🌐 Clientes, colaboradores y proveedores
+
+Se habilitará un área informativa para las relaciones externas de TruckBY.
+
+- Información corporativa.
+- Consultas generales.
+- Propuestas de colaboración.
+- Solicitudes de información.
+- Relaciones con comunidades.
+- Contacto institucional.
+
+Esta sección representará una estructura de relaciones empresariales, sin afirmar acuerdos comerciales reales que no existan.
+
+## 🖥️ Plataformas digitales corporativas
+
+TruckBY desarrollará su propio ecosistema tecnológico.
+
+| Plataforma          | Función                       |
+| ------------------- | ----------------------------- |
+| TruckBY Web Oficial | Presencia corporativa pública |
+| TruckBY Admin       | Administración y dirección    |
+| TruckBY Empleados   | Recursos Humanos y personal   |
+| TruckBY Control     | Supervisión y operaciones     |
+| TruckBY Driver      | Herramientas para conductores |
+| TruckBY Connect     | Comunicación interna          |
+| TruckBY Fleet       | Gestión de vehículos          |
+| TruckBY Dispatch    | Planificación de transportes  |
+
+## 📊 Gestión empresarial
+
+El futuro sistema corporativo permitirá centralizar:
+
+- Gestión de personal.
+- Gestión documental.
+- Control de flota.
+- Planificación de servicios.
+- Registro de operaciones.
+- Gastos y liquidaciones virtuales.
+- Estadísticas de rendimiento.
+- Informes de actividad.
+- Auditoría administrativa.
+- Gestión de departamentos.
+
+## 📰 Sala de prensa y actualidad
+
+La web oficial dispondrá de un espacio de comunicación corporativa para publicar:
+
+- Noticias de TruckBY.
+- Comunicados de Dirección.
+- Incorporaciones.
+- Actualizaciones de flota.
+- Nuevas instalaciones virtuales.
+- Eventos y convoyes.
+- Novedades tecnológicas.
+- Informes públicos de actividad.
 
 ## 🎨 Identidad corporativa
 
-Colores principales:
+La imagen institucional seguirá una línea Corporate Premium.
 
-| Color | Uso |
-|---|---|
-| Azul marino | Identidad y fondos |
-| Blanco | Limpieza visual |
-| Naranja | Elementos destacados |
-| Plata | Detalles corporativos |
+| Color       | Aplicación                  |
+| ----------- | --------------------------- |
+| Azul marino | Identidad institucional     |
+| Negro       | Diseño y fondos             |
+| Blanco      | Contenido corporativo       |
+| Rojo        | Identificación y destacados |
+| Plata       | Detalles visuales           |
 
 ## 🗺️ Hoja de ruta
 
 - [x] Definición de identidad corporativa.
-- [x] Diseño inicial de la web.
-- [x] Definición de la estructura empresarial.
-- [x] Selección de Madrid como sede inicial.
-- [ ] Completar la flota inicial.
-- [ ] Configurar departamentos.
-- [ ] Configurar registros de Trucky.
-- [ ] Desarrollar TruckBy Control Center.
-- [ ] Integrar los datos de actividad.
-- [ ] Desarrollar gestión económica.
-- [ ] Publicar la web corporativa definitiva.
+- [x] Diseño de estructura empresarial.
+- [x] Definición de departamentos.
+- [x] Planificación de la web oficial.
+- [ ] BETA 0.1 — Estructura corporativa.
+- [ ] BETA 0.2 — Inicio y presentación institucional.
+- [ ] BETA 0.3 — Servicios y flota.
+- [ ] BETA 0.4 — Recursos Humanos e incorporaciones.
+- [ ] BETA 0.5 — Noticias y comunicación.
+- [ ] BETA 0.6 — Comunidad y eventos.
+- [ ] BETA 0.7 — Contacto y relaciones externas.
+- [ ] BETA 0.8 — Administración de contenidos.
+- [ ] BETA 0.9 — Integración corporativa.
+- [ ] BETA 1.0 — Lanzamiento oficial.
 
-## 🔐 Seguridad
+## 🔐 Seguridad y protección de datos
 
-La seguridad será una prioridad en el desarrollo.
+La plataforma incorporará medidas de protección y privacidad:
 
-- No publicar contraseñas ni claves API.
-- No compartir tokens de Discord.
-- Utilizar variables de entorno para credenciales.
-- Proteger los accesos administrativos.
-- Implementar permisos por departamento.
-- Utilizar conexiones HTTPS en producción.
+- Gestión de permisos.
+- Protección de cuentas.
+- Contraseñas almacenadas mediante hashing seguro.
+- Protección de documentos privados.
+- Separación entre áreas públicas y privadas.
+- Registro de actividad administrativa.
+- Copias de seguridad.
+- Conexiones HTTPS en producción.
+- Protección de credenciales y claves de integración.
 
-## 📌 Estado del proyecto
+## 📌 Estado corporativo del proyecto
 
-**TruckBy Logistics se encuentra en fase de desarrollo y configuración.**
+**TruckBY Group se encuentra en fase de desarrollo y expansión de su estructura empresarial virtual.**
 
-Las funciones descritas como futuras todavía no están implementadas ni conectadas.
+Las divisiones, departamentos, instalaciones y herramientas descritas se incorporarán progresivamente. Las funciones todavía no desarrolladas se identificarán como pendientes de implementación.
 
 ## ⚖️ Aviso legal
 
-TruckBy Logistics es un proyecto independiente de simulación y comunidad.
+TruckBY Group es un proyecto independiente de simulación de transporte y comunidad virtual. Su estructura empresarial es una representación virtual y no constituye por sí misma una empresa de transporte legalmente constituida ni acredita autorizaciones comerciales o licencias de transporte.
 
-Euro Truck Simulator 2 pertenece a SCS Software. TruckBy Logistics no está afiliada, patrocinada ni respaldada oficialmente por SCS Software.
+Euro Truck Simulator 2 y American Truck Simulator son productos de SCS Software. TruckBY no está afiliada, patrocinada ni respaldada oficialmente por SCS Software.
 
----
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-<p align="center">
+**TRUCKBY GROUP**
 
-**TRUCKBY LOGISTICS**
-
-*Conectando destinos, construyendo confianza.*
-
-</p>
+*Transporte, logística y soluciones empresariales.*
